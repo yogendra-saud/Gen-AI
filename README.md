@@ -132,14 +132,3 @@ This repository is continuously evolving as I learn new concepts, experiment wit
 
 New implementations and improvements will be added along the way.
 
----
-
-##  Connect
-
-**Yogendra Saud**
-
-- GitHub: [@yogendra-saud](https://github.com/yogendra-saud)
-
----
-
-⭐ If you find something useful here, feel free to explore the repository!
